@@ -1,0 +1,24 @@
+{
+  "source": "https://www.douyin.com/video/0000000000000000000",
+  "title": "合成样例 B：先验证再扩大范围",
+  "description": "这是示例，不是真实视频内容。示例资源： https://github.com/vercel-labs/skills/releases",
+  "coverage_note": "合成离线教学数据；未访问平台。",
+  "reported_comments": 3,
+  "comments": [
+    {
+      "id": "demo-b-1",
+      "text": "同一个项目的发布页可以与主仓库归为一个项目。https://github.com/vercel-labs/skills/releases",
+      "likes": 5
+    },
+    {
+      "id": "demo-b-2",
+      "text": "哈哈哈",
+      "likes": 20
+    },
+    {
+      "id": "demo-b-3",
+      "text": "要保留来自不同视频的出处和新观点。",
+      "likes": 1
+    }
+  ]
+}

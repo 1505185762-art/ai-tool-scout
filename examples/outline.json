@@ -1,0 +1,49 @@
+{
+  "title": "两个合成视频的离线演示（非真实视频）",
+  "summary": "先明确需要解决什么，再以小样验证工具；重复项目合并为一条，保留出处。",
+  "content_type": "tool",
+  "lead": {
+    "worth_watch": "合成演示数据，不对应真实作品",
+    "worth_use": "仅演示资源去重和报告格式",
+    "next": "将真实授权的浏览器证据导入再核实"
+  },
+  "concepts": [
+    "需求对齐",
+    "小样验证",
+    "跨来源去重"
+  ],
+  "nodes": [
+    {
+      "label": "先确定需求",
+      "note": "先读正式文档和能力范围。",
+      "source_label": "V1"
+    },
+    {
+      "label": "再用小样验证",
+      "note": "只报告实际验证成功的结果。",
+      "source_label": "V2"
+    },
+    {
+      "label": "同项目合并",
+      "note": "重复资源保留两份来源。",
+      "source_label": "V1/V2"
+    }
+  ],
+  "comment_notes": [
+    {
+      "note": "示例评论建议先看官方文档再测试",
+      "comment_id": "V1/demo-a-1"
+    },
+    {
+      "note": "示例评论要求保留不同来源",
+      "comment_id": "V2/demo-b-3"
+    }
+  ],
+  "ai_notes": [
+    "这是人工合成的示例 outline，不代表实时 AI 评测。"
+  ],
+  "limitations": [
+    "没有真实视频、真实评论或实际播放时间证据。",
+    "没有读取实时 GitHub Stars 或资源评价，不评分。"
+  ]
+}

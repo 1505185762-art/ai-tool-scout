@@ -1,0 +1,24 @@
+{
+  "source": "https://www.bilibili.com/video/BV1abc",
+  "title": "合成样例 A：先确认工具需求",
+  "description": "这是示例，不是真实视频内容。一个工作流可先查文档再选工具： https://github.com/vercel-labs/skills",
+  "coverage_note": "合成离线教学数据；未访问平台。",
+  "reported_comments": 3,
+  "comments": [
+    {
+      "id": "demo-a-1",
+      "text": "先阅读官方说明，再用一个小样例验证。https://github.com/vercel-labs/skills",
+      "likes": 8
+    },
+    {
+      "id": "demo-a-2",
+      "text": "哈哈哈",
+      "likes": 30
+    },
+    {
+      "id": "demo-a-3",
+      "text": "如果没有本地工具权限，就不要宣称已经安装。",
+      "likes": 2
+    }
+  ]
+}
