@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 工具侦察员 · 视频研究"
+  short_description: "低额度总结视频与评论，提取资源、绘制导图、评估 AI 工具"
+  default_prompt: "用 $ai-tool-scout 分析这个视频和评论区，制作导图，列出资源链接及出处；如果是 AI 工具再评估值不值得装。"
